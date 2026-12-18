@@ -1,5 +1,5 @@
 {% set name = "Levenshtein" %}
-{% set version = "0.27.6" %}
+{% set version = "0.28.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/levenshtein-{{ version }}.tar.gz
-  sha256: 3de67a36401021ecb959333b98d5661b049cf85db31ca629898e3469af21da4a
+  sha256: 3a465bccb3baf0de3d12a06ea260c0eac7d806170106db58d42489757f4d0c0c
 
 build:
-  number: 1
+  number: 0
   script:
     - {{ PYTHON }} -m pip install . -vvv
 
